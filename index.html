@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Profil Saya</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* HEADER 16:9 */
+.header{
+    width:100%;
+    aspect-ratio:16/9;
+    background:url("https://picsum.photos/1600/900") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.header h1{
+    font-size:50px;
+    background:rgba(0,0,0,0.5);
+    padding:20px 40px;
+    border-radius:10px;
+}
+
+/* PROFIL */
+.profile{
+    text-align:center;
+    margin-top:-80px;
+}
+
+.profile img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.bio{
+    max-width:600px;
+    margin:auto;
+    padding:20px;
+}
+
+.bio p{
+    color:#555;
+}
+
+/* SOSIAL MEDIA */
+.social{
+    margin-top:10px;
+}
+
+.social a{
+    text-decoration:none;
+    margin:10px;
+    padding:10px 20px;
+    background:#0077ff;
+    color:white;
+    border-radius:6px;
+}
+
+.social a:hover{
+    background:#0056b3;
+}
+
+footer{
+    margin-top:40px;
+    padding:20px;
+    text-align:center;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>Nama Kamu</h1>
+</div>
+
+<div class="profile">
+<img src="foto.jpg" alt="Foto Profil">
+
+<div class="bio">
+<h2>Tentang Saya</h2>
+<p>
+Tuliskan deskripsi singkat tentang diri kamu di sini.
+Misalnya pekerjaan, hobi, atau keahlian.
+</p>
+
+<div class="social">
+<a href="#">Instagram</a>
+<a href="#">GitHub</a>
+<a href="#">WhatsApp</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 Website Profil Saya
+</footer>
+
+</body>
+</html>
